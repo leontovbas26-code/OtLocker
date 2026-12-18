@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+otlocker-report.json
+otlocker-report.csv
+otlocker-backup-*.json
+otlocker-deletions.jsonl
+*.log
